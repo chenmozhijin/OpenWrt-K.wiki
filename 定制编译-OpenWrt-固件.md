@@ -3,7 +3,7 @@
 
 ## 1.fork本仓库
 
-回到Code页面点击右上角的Fork再点击Create fork
+回到Code页面点击右上角的Fork，再点击Create fork
 
 ## 2.修改配置
 
