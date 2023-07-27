@@ -20,7 +20,7 @@ curl -O https://raw.githubusercontent.com/chenmozhijin/OpenWrt-K/main/config_bui
 
 1. 填写openwrt编译所用的分支或tag
 2. 填写你fork的openwrt-k编译仓库地址（如果你想以本仓库的配置为基础修改就默认即可）
-3. 选择导入的OpenWrt-K配置(请使用已有的完整的配置进行导入)
+3. 选择导入的OpenWrt-K配置(请使用已有的完整配置进行导入)
 4. 选择一种选择导入拓展软件包配置的方式
 5. 配置拓展软件包（你也可以返回主菜单稍后配置）
 6. 准备运行环境（请确保你拥有良好的网络环境）
