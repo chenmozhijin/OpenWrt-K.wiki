@@ -1,4 +1,4 @@
-## OpenWrt-K 使用指南
+## [OpenWrt-K 使用指南](https://github.com/chenmozhijin/OpenWrt-K/wiki/OpenWrt%E2%80%90K-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 * [固件使用方法](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
   * [下载&安装](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#1-%E4%B8%8B%E8%BD%BD%E5%9B%BA%E4%BB%B6)
   * [配置固件](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#3-%E9%85%8D%E7%BD%AE%E5%9B%BA%E4%BB%B6)
