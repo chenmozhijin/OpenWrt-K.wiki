@@ -1,0 +1,16 @@
+## OpenWrt-K 使用指南
+* [固件使用方法](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+  * [下载&安装](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#1-%E4%B8%8B%E8%BD%BD%E5%9B%BA%E4%BB%B6)
+  * [配置固件](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%9B%BA%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#3-%E9%85%8D%E7%BD%AE%E5%9B%BA%E4%BB%B6)
+* [仓库基本介绍](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D)
+  * [基本结构](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D#1%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9E%84)
+  * [编译流程](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D#2%E7%BC%96%E8%AF%91%E6%B5%81%E7%A8%8B)
+  * [配置文件](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D#3-%E5%85%B3%E4%BA%8E%E6%AD%A4%E4%BB%93%E5%BA%93%E7%9A%84%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+* 定制编译OpenWrt固件
+  1. [fork本仓库](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#1fork%E6%9C%AC%E4%BB%93%E5%BA%93)
+  2. [修改配置](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#2%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE)
+     * 方法1[使用OpenWrt‐k配置构建工具](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BD%BF%E7%94%A8OpenWrt%E2%80%90k%E9%85%8D%E7%BD%AE%E6%9E%84%E5%BB%BA%E5%B7%A5%E5%85%B7)  
+     * 方法2[手动修改配置](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E6%89%8B%E5%8A%A8%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE)
+  3. [运行编译工作流](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#3-%E8%BF%90%E8%A1%8C%E7%BC%96%E8%AF%91%E5%B7%A5%E4%BD%9C%E6%B5%81)
+  4. [下载固件](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#4-%E4%B8%8B%E8%BD%BD%E5%9B%BA%E4%BB%B6)
+  5. [注意事项](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#5%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
