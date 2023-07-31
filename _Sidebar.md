@@ -14,3 +14,4 @@
   3. [运行编译工作流](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#3-%E8%BF%90%E8%A1%8C%E7%BC%96%E8%AF%91%E5%B7%A5%E4%BD%9C%E6%B5%81)
   4. [下载固件](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#4-%E4%B8%8B%E8%BD%BD%E5%9B%BA%E4%BB%B6)
   5. [注意事项](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#5%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+* [常见问题](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
