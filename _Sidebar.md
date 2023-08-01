@@ -6,7 +6,7 @@
   * [基本结构](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D#1%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9E%84)
   * [编译流程](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D#2%E7%BC%96%E8%AF%91%E6%B5%81%E7%A8%8B)
   * [配置相关](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BB%93%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D#3-%E5%85%B3%E4%BA%8E%E6%AD%A4%E4%BB%93%E5%BA%93%E7%9A%84%E9%85%8D%E7%BD%AE)
-* 定制编译OpenWrt固件
+* [定制编译OpenWrt固件](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6)
   1. [fork本仓库](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#1fork%E6%9C%AC%E4%BB%93%E5%BA%93)
   2. [修改配置](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%AE%9A%E5%88%B6%E7%BC%96%E8%AF%91-OpenWrt-%E5%9B%BA%E4%BB%B6#2%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE)
      * 方法1[使用OpenWrt‐k配置构建工具](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E4%BD%BF%E7%94%A8OpenWrt%E2%80%90k%E9%85%8D%E7%BD%AE%E6%9E%84%E5%BB%BA%E5%B7%A5%E5%85%B7)  
