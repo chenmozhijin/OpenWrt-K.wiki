@@ -40,13 +40,13 @@ curl -O https://raw.githubusercontent.com/chenmozhijin/OpenWrt-K/main/config_bui
 > 注：你也可以修改生成的配置文件夹名再上传，这样新文件夹名就是配置名，你可以到config/OpenWrt.config设置工作流要编译的配置(文件夹名请勿出现任何括号)
 
 ## OpenWrt-k配置构建工具使用注意事项
-1. 此工具可能时常有更新，建议使用最新的版本与仓库。新旧部分配置可能不兼容注意修改。
+1. 此工具可能有更新，建议使用最新版本工具与仓库。新旧部分配置可能不兼容,请注意修改。
 2. (重新)配置OpenWrt-K存储库地址\分支、OpenWrt branch或tag与拓展软件包功能需要调用github api(每个ip访问api有次数限制)
 3. 配置拓展软件包选项中也可以重新导入拓展软件包配置
 4. 配置拓展软件包后需要重新载入拓展软件包才能应用新的拓展软件包配置到本地生成配置用的openwrt
 5. OpenWrt-K拓展配置会在(重新)配置OpenWrt-K存储库地址\分支、OpenWrt branch或tag与拓展软件包从仓库获取
-6. 关于你是否要修改openwrt的TARGET配置？选项：因为openwrt在切换目标架构时其他配置会被重置所以有此功能。选择“是”会先备份配置你修改完后在还原，“否”则是正常的打开配置菜单，但需要注意的是部分软件包可能兼容你原来的架构不兼容你修改后的架构导致出现[常见问题](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)中的情况。
-7. 如果已经准备环境了，在使用重新配置OpenWrt-K存储库地址\分支、OpenWrt branch或tag与拓展软件包功能重新配置了openwet的branch或tag，则大概率会报错请先执行清除运行环境。
+6. 关于“你是否要修改openwrt的TARGET配置？选项”：因为openwrt在切换目标架构时其他配置会被重置所以有此功能。选择“是”会先备份配置你修改完后在还原，“否”则是正常的打开配置菜单，但需要注意的是部分软件包可能兼容你原来的架构不兼容你修改后的架构导致出现[常见问题](https://github.com/chenmozhijin/OpenWrt-K/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)中的情况。
+7. 如果已经准备环境了，在使用“重新配置OpenWrt-K存储库地址\分支、OpenWrt branch或tag与拓展软件包”功能时配置了不同的openwet的branch或tag，则大概率会报错，请先执行清除运行环境。
 8. 如果你在使用过程中遇到其他问题欢迎提[issue](https://github.com/chenmozhijin/OpenWrt-K/issues)或[discussions](https://github.com/chenmozhijin/OpenWrt-K/discussions)。
 ## 附一张配置构建工具的图片
 
